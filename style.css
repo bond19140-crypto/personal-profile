@@ -1,0 +1,114 @@
+/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif, sans-serif;
+    background-color: #ffffff;
+}
+
+/* HEADER */
+.header {
+    background: url('code3.jpg') no-repeat center/cover;
+    color: rgba(253, 254, 254, 0.966);
+    padding: 40px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 10px;
+    font-weight:bolder;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: 18px;
+    display: inline-block;
+}
+
+/* PROFILE SECTION (FLEXBOX) */
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    gap: 20px;
+}
+
+.profile img {
+    width: 150px;
+    height: 5000;
+    border-radius: 50%;
+    display: -webkit-box;
+}
+
+.bio {
+    max-width: 400px;
+    font-size: 15px;
+    text-align: left;
+}
+
+/* SKILLS SECTION (GRID) */
+.skills {
+    text-align: center;
+    padding: 17px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill {
+    background-color: #217a64;
+    color: rgb(254, 255, 255);
+    padding: 10px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+/* CONTACT FORM */
+.contact {
+    padding: 40px;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    display: block;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #d3c4c4;
+    color: rgb(70, 25, 25);
+    border: none;
+    display: inline-block;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0a0404;
+    color: rgb(254, 244, 255);
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
